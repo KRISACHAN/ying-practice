@@ -22,7 +22,7 @@
     "graphql-config": "3.2.0",
     "graphql-subscriptions": "1.1.0",
     "graphql-tag": "2.11.0",
-    "mongodb": "3.6.3"
+    "mongodb": "7.9.0"
   },
   "devDependencies": {
     "@graphql-cli/codegen": "1.17.16",
